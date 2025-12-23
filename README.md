@@ -1,19 +1,18 @@
-Yuan 的 HTTP Echo Server (Slide)
+Yuan 的 Yuan 的 Fimg佔位圖產生站 (Slide)
 ===
 
-* 本投影片網址: <https://yuaner.tw/slide-cloudflare-echo-server/>
-* 專案網址: <https://github.com/chyuaner/cloudflare-echo-server>
+* Demo: <https://fimg.yuaner.tw>
+* 專案原始碼 <https://github.com/chyuaner/node-fimg-generator>
 
 這個Repo是我做這個專案的心得整理
 
 ## 以下是這個專案的簡介
 
-本專案是提供CDN Edge層級的http回音鸚鵡伺服器（也提供本機端獨立運作的方式）
+以在CDN原生直接運行的條件下，重新復刻 Fake images please? 的原有功能。在設計網站時，在已知尺寸的情況下，可快速插入預留圖可以幫助您排版。
 
-就如字面上所說的，你對我發出的Request後，我的伺服器就會把我從你這邊接到的資訊：以什麼網址字串、帶了什麼Post Body、Request Header，一五一實的以ResponseBody方式回應給你。
+並在原有的網址結構基礎下，加入分組式的網址結構，預留未來加入其他內容類型的彈性。
 
-同時也可以當作MyIP查詢使用，會顯示在「Host」區塊。
-
+同時也新增邊緣背景設計的功能，方便用於製作螢幕截圖示意圖、簡報圖美化用途。
 
 ## 投影片採用模板
 * 官網： <https://marp.app/>
