@@ -119,6 +119,8 @@ tpl(drool-l)
 
 # 精心設計的網址結構
 
+![](/img/eurl.png)
+
 ---
 
 # 網址結構
@@ -162,18 +164,18 @@ tpl(drool-l)
 
 ---
 
-### 多檔案格式輸出
+# 多檔案格式輸出
 
 本專案提供輸出SVG與PNG格式，並提供三種方式控制你想拿的檔案格式：
 
 若網址參數帶入 `?filetype=png` ，或是 Header帶入 `Accept: image/png`，或是網址結尾以 .png 字串的話，就控制由png輸出。 
 
-優先順序： 
+### 優先順序： 
 `?filetype=png` > `.png` > `Accept: image/png`
 
 ---
 
-## 預設格式的理由
+# 預設格式的理由
 雖然Fake images please?原本是以png為主，不過在本次專案中，將改以SVG為預設。
 
 ### SVG
@@ -187,29 +189,29 @@ tpl(drool-l)
 ## 控制參數的優先順序
 主要考量是以操作直覺性為主！
 
-##### 1. ?filetype=png （由URL Query參數決定）
+1. `?filetype=png` （由URL Query參數決定）
 考量這個為最優先，是考量到使用者可能會用Postman Params界面，會希望能在界面上方便用句選取消的方式來控制
 
-##### 2. .png （由副檔名決定）
+2. `.png` （由副檔名決定）
 對人類使用者與一般客戶端程式來說，最直覺也最習慣的指定方式
 
-##### 3. Accept: image/png （由HTTP Header決定）
+3. `Accept: image/png` （由HTTP Header決定）
 主流瀏覽器與比較成熟的客戶端，在發送HTTP Request時，就會直接順便宣告要接受什麼格式
 
-##### 4. 都沒指定
+4. 都沒指定
 目前直接以SVG為主。下述以SVG為主的理由：
 
 ---
 
 # 全功能的前端UI
 
-![](https://fimg.yuaner.tw/bg/10/5/3/ph/1920x1080/dadada/81695B)
+![bg right:60% 100%](./img/screenshot.png)
 
 雖然可完全由URL控制，但...你可能還是想要有所見即所得的東西～
 
 ---
 
-## RWD支援
+# RWD支援
 
 | Phone | Tablet | Desktop |
 | -------- | -------- | -------- |
@@ -217,7 +219,7 @@ tpl(drool-l)
 
 ---
 
-## 支援 Dark Mode設計
+# 支援 Dark Mode設計
 
 
 | Column 1 | Column 2 |
@@ -226,9 +228,8 @@ tpl(drool-l)
 
 ---
 
-## 對齊網址結構
-
-![](https://fimg.yuaner.tw/604x1101)
+# 對齊網址結構
+![bg left](https://fimg.yuaner.tw/604x1101)
 
 用顏色區分四大部份，並與網址欄對齊
 
@@ -236,13 +237,13 @@ tpl(drool-l)
 
 ---
 
-## 特製的下拉式選單
+# 特製的下拉式選單
 
 因應有選擇圖片、字體需求，特別重新設計下拉式選單
 
 | 背景選擇 | 字體選擇 |
 | -------- | -------- |
-| ![](https://fimg.yuaner.tw/536x268)     | ![](https://fimg.yuaner.tw/536x268)     |
+| ![](./img/dropdown-tpl.png)     | ![](./img/dropdown-font.png)     |
 
 ---
 
